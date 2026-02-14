@@ -10,8 +10,6 @@ dist/
 .vite/
 
 ### Local env/config
-.env
-.env.local
 .env.*.local
 
 ### Editor / OS junk
@@ -24,6 +22,9 @@ Thumbs.db
 
 ### IDE
 .idea/
-.vscode/
 
 
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
